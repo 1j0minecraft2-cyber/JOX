@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0f111a 0%, #050608 100%);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* الحاوية الرئيسية للموبايل */
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+/* البروفايل */
+.profile-card {
+    margin-bottom: 40px;
+}
+
+/* تنسيق الدائرة المحيطة باللوجو */
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+    overflow: hidden;
+    border: 2px solid #00f2fe; /* خط النيون الأزرق اللي ماشي مع اللوجو */
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+}
+
+/* التعديل الذكي عشان يركز على سنتر اللوجو المستطيل */
+.avatar img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: center; /* بيجيب نص الصورة بالملي جوه الدائرة */
+}
+
+.profile-card h1 {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+    background: linear-gradient(45deg, #ffffff, #00f2fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.profile-card .bio {
+    color: #a0a0a5;
+    font-size: 14px;
+    padding: 0 10px;
+}
+
+/* تنظيم المجموعات */
+.links-category {
+    margin-bottom: 30px;
+    text-align: right;
+}
+
+.links-category h2 {
+    font-size: 15px;
+    color: #555866;
+    margin-bottom: 12px;
+    padding-right: 5px;
+    font-weight: 700;
+}
+
+/* أزرار الروابط */
+.link-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: #fff;
+    text-decoration: none;
+    padding: 16px 20px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.25s ease;
+}
+
+/* تأثير الهوفر المتناسق مع ألوان اللوجو */
+.link-item:hover {
+    transform: scale(1.02);
+    background: rgba(0, 242, 254, 0.04);
+    border-color: #00f2fe;
+    box-shadow: 0 5px 20px rgba(0, 242, 254, 0.15);
+}
+
+/* التيك توك بادج */
+.badge {
+    background: linear-gradient(45deg, #00f2fe, #4facfe);
+    color: #000;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 900;
+}
+
+.link-item:active {
+    transform: scale(0.98);
+}
+
+footer {
+    margin-top: 10px;
+    color: #333540;
+    font-size: 12px;
+}
